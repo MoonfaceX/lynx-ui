@@ -5,8 +5,8 @@
 import '../../../../apps/examples/Checkbox/Basic/index.css'
 import '../../../../apps/examples/Checkbox/shared/Checkmark/index.css'
 import { hitSlop } from '../../../../apps/examples/Checkbox/shared/hitSlop.ts'
-import { append, setText, styled, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, setText, styled, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createCheckbox } from '../index.js'
 
 example(root => {

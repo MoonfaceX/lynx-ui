@@ -2,8 +2,8 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { anchor } from '../shared/anchor.js'
-import { listenTrigger } from '../shared/press.js'
+import { anchor } from '../ui-sdk/anchor.js'
+import { listenTrigger } from '../ui-sdk/press.js'
 
 export function createPopover(parent, options) {
   const popover = anchor(parent, {

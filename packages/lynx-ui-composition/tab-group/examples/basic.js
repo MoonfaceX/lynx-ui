@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/TabGroup/Basic/index.css'
 import { tabs } from '../../../../apps/examples/TabGroup/Basic/data.ts'
-import { append, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createTabGroup } from '../index.js'
 
 example(root => {

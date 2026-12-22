@@ -17,8 +17,8 @@ import {
   styled,
   text,
   view,
-} from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+} from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createFeedList } from '../index.js'
 
 function spinner(className) {

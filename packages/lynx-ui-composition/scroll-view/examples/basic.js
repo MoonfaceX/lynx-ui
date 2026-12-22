@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/ScrollView/Basic/index.css'
 import '../../../../apps/examples/ScrollView/shared/CircleCard/index.css'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createScrollView } from '../index.js'
 
 example(root => {

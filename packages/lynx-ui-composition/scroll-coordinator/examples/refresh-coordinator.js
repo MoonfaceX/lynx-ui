@@ -6,8 +6,8 @@ import '../../../../apps/examples/ScrollCoordinator/shared/base.css'
 import { collection, refreshLabel, storyList } from './shared/demo.js'
 import { createButton } from '../../button/index.js'
 import { action, disposeTogether } from '../../examples/shared/demo.js'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const list = storyList('collection-list', false)

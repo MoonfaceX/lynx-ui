@@ -6,8 +6,8 @@ import '../../../../apps/examples/Popover/ArrowAlignment/index.css'
 import { anchorSlot, openMenu } from './shared/demo.js'
 import { createButton } from '../../button/index.js'
 import { replaceChildren } from '../../examples/shared/demo.js'
-import { append, flush, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   __SetClasses(root, 'demo-container luna-dark')

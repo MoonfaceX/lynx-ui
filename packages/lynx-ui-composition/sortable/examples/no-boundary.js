@@ -6,8 +6,8 @@ import '../../../../apps/examples/Sortable/shared/base.css'
 import '../../../../apps/examples/Sortable/shared/palette.css'
 import '../../../../apps/examples/Sortable/NoBoundary/index.css'
 import { createDemoData } from '../../../../apps/examples/Sortable/shared/data.ts'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createSortable } from '../index.js'
 
 example(root => {

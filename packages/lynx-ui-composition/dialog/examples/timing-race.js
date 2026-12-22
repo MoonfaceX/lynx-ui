@@ -9,8 +9,8 @@ import {
   disposeTogether,
   replaceChildren,
 } from '../../examples/shared/demo.js'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createDialog } from '../index.js'
 
 example(root => {

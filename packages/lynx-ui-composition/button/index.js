@@ -2,8 +2,8 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { styled, variants, view } from '../shared/elements.js'
-import { press } from '../shared/press.js'
+import { styled, variants, view } from '../ui-sdk/elements.js'
+import { press } from '../ui-sdk/press.js'
 
 // The node owns the listeners, so it can be passed directly to a trigger slot.
 export function createButton(options) {

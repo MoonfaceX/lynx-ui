@@ -7,8 +7,8 @@ import '../../../../apps/examples/Slider/shared/slider-primitives.css'
 import '../../../../apps/examples/Slider/Facade/index.css'
 import { section, sliderRow } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 
 example(root => {
   const rows = [

@@ -15,8 +15,8 @@ import {
   styled,
   text,
   view,
-} from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+} from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 
 example(root => {
   const card = canvas(root, 'berry')

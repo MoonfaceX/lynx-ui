@@ -5,8 +5,8 @@
 
 import '../../../../apps/examples/List/shared/ListItemCard/index.css'
 import '../../../../apps/examples/List/MaxSize/index.css'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createList } from '../index.js'
 
 example(root => {

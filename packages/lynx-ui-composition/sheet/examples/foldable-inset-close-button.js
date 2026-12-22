@@ -8,7 +8,7 @@ import '../../../../apps/examples/Sheet/shared/surfaces.css'
 import '../../../../apps/examples/Sheet/shared/foldable.css'
 import { article } from './shared/article.js'
 import { trigger } from './shared/demo.js'
-import { example } from '../../shared/example.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   return article(root, open => trigger('Open sheet', () => open('close')))

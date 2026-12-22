@@ -3,8 +3,8 @@
 // LICENSE file in the root directory of this source tree.
 
 import '../../../../apps/examples/Input/KeyboardAwareInScrollView/index.css'
-import { text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createInput, createTextArea } from '../index.js'
 import { keyboardPage } from './shared/responder.js'
 

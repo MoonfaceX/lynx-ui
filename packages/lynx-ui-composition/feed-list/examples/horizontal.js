@@ -7,6 +7,6 @@ import '../../../../apps/examples/FeedList/shared/FeedCardHorizontal/index.css'
 import '../../../../apps/examples/FeedList/shared/horizontal-base.css'
 import '../../../../apps/examples/FeedList/Horizontal/index.css'
 import { horizontalFeed } from './shared/demo.js'
-import { example } from '../../shared/example.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => horizontalFeed(root, false))

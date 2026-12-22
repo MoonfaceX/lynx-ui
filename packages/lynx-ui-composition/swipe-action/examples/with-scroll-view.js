@@ -6,8 +6,8 @@
 import '../../../../apps/examples/SwipeAction/WithScrollView/index.css'
 import { disposeTogether } from '../../examples/shared/demo.js'
 import { createScrollView } from '../../scroll-view/index.js'
-import { append, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createSwipeAction } from '../index.js'
 
 example(root => {

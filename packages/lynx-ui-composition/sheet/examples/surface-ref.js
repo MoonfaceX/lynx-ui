@@ -9,8 +9,8 @@ import '../../../../apps/examples/Sheet/shared/base.css'
 import '../../../../apps/examples/Sheet/shared/surfaces.css'
 import '../../../../apps/examples/Sheet/SurfaceRef/index.css'
 import { launch, surfaceAction, surfacePanel } from './shared/surface.js'
-import { text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   launch(root, 'A custom width spring', null, 'Open panel', () => sheet.open())

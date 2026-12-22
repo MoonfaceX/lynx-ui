@@ -8,6 +8,7 @@ import { story, tabBar } from './shared/demo.js'
 import { sections } from '../../../../apps/examples/ScrollCoordinator/ViewPagerList/data.ts'
 import { disposeTogether } from '../../examples/shared/demo.js'
 import { createList } from '../../list/index.js'
+import { createTabGroup } from '../../tab-group/index.js'
 import {
   append,
   detail,
@@ -15,9 +16,8 @@ import {
   setText,
   text,
   view,
-} from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
-import { createTabGroup } from '../../tab-group/index.js'
+} from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createViewPager } from '../../view-pager/index.js'
 import { createScrollCoordinator } from '../index.js'
 

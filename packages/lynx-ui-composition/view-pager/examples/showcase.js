@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/ViewPager/Showcase/index.css'
 import { pages } from '../../../../apps/examples/ViewPager/Showcase/data.ts'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createViewPager } from '../index.js'
 
 example(root => {

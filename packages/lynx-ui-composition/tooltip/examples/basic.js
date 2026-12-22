@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/Tooltip/shared/base.css'
 import { createButton } from '../../button/index.js'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createTooltip } from '../index.js'
 
 example(root => {

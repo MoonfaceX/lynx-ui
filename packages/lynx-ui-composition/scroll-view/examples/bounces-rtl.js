@@ -7,6 +7,6 @@ import '../../../../apps/examples/ScrollView/shared/CircleCard/index.css'
 import '../../../../apps/examples/ScrollView/shared/base.css'
 import '../../../../apps/examples/ScrollView/BouncesRTL/index.css'
 import { bouncingCards } from './shared/demo.js'
-import { example } from '../../shared/example.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => bouncingCards(root, true))

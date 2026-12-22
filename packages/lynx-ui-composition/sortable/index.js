@@ -9,8 +9,8 @@ import {
   listen,
   measure,
   view,
-} from '../shared/elements.js'
-import { clamp, pan } from '../shared/pan.js'
+} from '../ui-sdk/elements.js'
+import { clamp, pan } from '../ui-sdk/pan.js'
 
 // Keep the original child order while dragging so the handle retains touch ownership.
 export function createSortable(

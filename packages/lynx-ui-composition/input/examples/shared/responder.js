@@ -11,7 +11,7 @@ import {
   listen,
   styled,
   view,
-} from '../../../shared/elements.js'
+} from '../../../ui-sdk/elements.js'
 import { createKeyboardResponder } from '../../keyboard.js'
 
 export function keyboardPage(

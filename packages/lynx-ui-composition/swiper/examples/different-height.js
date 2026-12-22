@@ -7,7 +7,7 @@ import '../../../../apps/examples/Swiper/Common/Card/styles.css'
 import '../../../../apps/examples/Swiper/Common/Indicator/styles.css'
 import '../../../../apps/examples/Swiper/DifferentHeight/styles.css'
 import { carousel, slideCard, viewportWidth } from './shared/demo.js'
-import { example } from '../../shared/example.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   __SetClasses(root, 'container lunaris-dark')

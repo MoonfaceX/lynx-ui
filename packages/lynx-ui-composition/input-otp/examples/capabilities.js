@@ -7,8 +7,8 @@ import '../../../../apps/examples/InputOTP/Capabilities/index.css'
 import { codeField } from './shared/demo.js'
 import { INPUT_TYPE_FIXTURES } from '../../../../apps/examples/InputOTP/Capabilities/data.ts'
 import { keyboardPage } from '../../input/examples/shared/responder.js'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const page = keyboardPage(root, {

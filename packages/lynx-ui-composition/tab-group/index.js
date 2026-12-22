@@ -12,8 +12,8 @@ import {
   styled,
   variants,
   view,
-} from '../shared/elements.js'
-import { motion, spring } from '../shared/motion.js'
+} from '../ui-sdk/elements.js'
+import { motion, spring } from '../ui-sdk/motion.js'
 
 export function createTabGroup(
   {

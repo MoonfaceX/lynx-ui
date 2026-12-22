@@ -5,8 +5,8 @@
 import '../../../../apps/examples/Button/PropagateTapEvent/index.css'
 import { formatTime } from '../../../../apps/examples/Button/PropagateTapEvent/utils/log.ts'
 import { replaceChildren } from '../../examples/shared/demo.js'
-import { append, flush, listen, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, listen, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createButton } from '../index.js'
 
 example(root => {

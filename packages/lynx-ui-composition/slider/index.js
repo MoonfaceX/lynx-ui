@@ -9,8 +9,8 @@ import {
   styled,
   variants,
   view,
-} from '../shared/elements.js'
-import { clamp, pan } from '../shared/pan.js'
+} from '../ui-sdk/elements.js'
+import { clamp, pan } from '../ui-sdk/pan.js'
 
 export function createSlider(
   {

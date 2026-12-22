@@ -3,9 +3,9 @@
 // LICENSE file in the root directory of this source tree.
 
 import { createList } from '../list/index.js'
-import { attachBounce, bounceOptions } from '../shared/bounce.js'
-import { view } from '../shared/elements.js'
-import { attachRefresh } from '../shared/refresh.js'
+import { attachBounce, bounceOptions } from '../ui-sdk/bounce.js'
+import { view } from '../ui-sdk/elements.js'
+import { attachRefresh } from '../ui-sdk/refresh.js'
 
 export function createFeedList(options) {
   const {

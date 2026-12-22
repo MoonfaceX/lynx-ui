@@ -2,7 +2,7 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { flush, styled } from '../shared/elements.js'
+import { flush, styled } from '../ui-sdk/elements.js'
 
 export function createKeyboardResponder(options) {
   const info = LynxRuntime.getSystemInfo()

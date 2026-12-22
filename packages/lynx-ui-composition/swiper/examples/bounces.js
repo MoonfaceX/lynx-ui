@@ -7,8 +7,8 @@ import '../../../../apps/examples/Swiper/Common/Indicator/styles.css'
 import '../../../../apps/examples/Swiper/Common/Demo/styles.css'
 import '../../../../apps/examples/Swiper/Bounces/styles.css'
 import { carousel, slideCard, viewportWidth } from './shared/demo.js'
-import { view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   return carousel(root, {

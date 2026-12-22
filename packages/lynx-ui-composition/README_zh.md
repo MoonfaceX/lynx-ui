@@ -23,13 +23,19 @@ python3 -m http.server 18771 --bind 127.0.0.1 --directory packages/lynx-ui-compo
 
 27 个组件共生成 135 个页面，覆盖示例注册表中启用的 133 个入口，另加独立的 Overlay 和 Presence 示例。测试会将 JavaScript 入口文件与各组件示例配置中启用的页面逐项核对。
 
-构建脚本只把各组件 `examples/` 目录第一层的 `.js` 文件作为页面入口。[Slider 基础示例](slider/examples/basic.js) 生成 `dist/slider.lynxml`，[PriceRange](slider/examples/price-range.js) 生成 `dist/slider-price-range.lynxml`。[公共示例 PreCommitHook](shared/examples/pre-commit-hook.js) 保留原有的 `dist/common-pre-commit-hook.lynxml` 路径。
+构建脚本只把各组件 `examples/` 目录第一层的 `.js` 文件作为页面入口。[Slider 基础示例](slider/examples/basic.js) 生成 `dist/slider.lynxml`，[PriceRange](slider/examples/price-range.js) 生成 `dist/slider-price-range.lynxml`。[公共示例 PreCommitHook](ui-sdk/examples/pre-commit-hook.js) 保留原有的 `dist/common-pre-commit-hook.lynxml` 路径。
 
 单个组件的示例辅助文件放在该组件的 `examples/shared/` 下，例如 [Sheet 的 demo.js](sheet/examples/shared/demo.js)。跨组件复用的示例辅助文件放在[工作区根目录的 `examples/shared/`](examples/shared/)。这些文件不会单独生成页面。
 
 页面直接调用组合函数，复用 `apps/examples` 的样式、数据和工具函数。构建时会拒绝 JSX、TSX 和 React 依赖。生成的 LynXML 内嵌页面脚本和样式，键盘避让和延迟挂载还会使用后台运行时。请在原生宿主中对照 ReactLynx 示例检查手势、动画和列表回收。
 
 ## 独立使用组件
+
+[createLayer](ui-sdk/layer.js) 也可通过 `dist/layer.js` 独立使用。将尚未挂载的节点传给 `createLayer(parent, { element, portal, level })`。浮层默认挂在 `parent` 下。创建时设置 `portal: true` 可挂到页面根节点，也可以给 `portal` 传入指定的容器节点。可选的数字 `level` 设置 z-index，同一目标容器下指定了层级的浮层按层级从低到高插入，同级按挂载顺序排列。用 `mount()`、`unmount()` 和 `isMounted()` 管理挂载状态，由调用方统一提交变更。`destroy()` 会卸载节点并阻止后续挂载。
+
+[createPositioner](ui-sdk/positioner.js) 可通过 `dist/positioner.js` 独立使用。传入锚点和浮层外框，滚动时调用 `remeasure()`，用 `isPositioned()` 判断能否响应点击。与 Layer 配合使用的示例见 [ui-sdk](ui-sdk/README.md)。
+
+设置 `portal` 后，Popover 和 Tooltip 将触发器留在原处，按视口坐标定位浮层。[滚动示例](popover/examples/with-scroll-view.js) 将菜单挂到滚动容器外的主题根节点，并在滚动时调用 `remeasure()` 跟随触发器。Presence 和 Overlay 也支持 `portal`。
 
 `createScrollView` 和 `createFeedList` 的 `bounceableOptions` 接受布尔值或对象。设置 `enableBounces` 后，用 `upperBounceItem` 和 `lowerBounceItem` 传入两端的内容节点。通过 `startBounceTriggerDistance` 和 `endBounceTriggerDistance` 分别控制两端触发 `onScrollToBounces({ direction })` 的距离。挂载时用 `element`，需要直接操作原生滚动节点时用 `scrollElement`。可参考[原生回弹事件](scroll-view/examples/native-use-bounces.js)和[横向列表](feed-list/examples/shared/demo.js)。
 

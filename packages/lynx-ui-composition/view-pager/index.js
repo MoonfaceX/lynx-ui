@@ -10,8 +10,8 @@ import {
   listen,
   pageId,
   styled,
-} from '../shared/elements.js'
-import { clamp } from '../shared/pan.js'
+} from '../ui-sdk/elements.js'
+import { clamp } from '../ui-sdk/pan.js'
 
 export function createViewPager(
   {

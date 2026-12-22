@@ -11,9 +11,9 @@ import {
   listen,
   styled,
   view,
-} from '../shared/elements.js'
-import { afterPaint, motion, spring } from '../shared/motion.js'
-import { clamp, pan } from '../shared/pan.js'
+} from '../ui-sdk/elements.js'
+import { afterPaint, motion, spring } from '../ui-sdk/motion.js'
+import { clamp, pan } from '../ui-sdk/pan.js'
 
 export { createSheetBody } from './layout.js'
 

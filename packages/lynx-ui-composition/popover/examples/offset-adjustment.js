@@ -7,8 +7,8 @@ import '../../../../apps/examples/Popover/shared/EllipsisIcon/index.css'
 import '../../../../apps/examples/Popover/shared/base.css'
 import '../../../../apps/examples/Popover/OffsetAdjustment/index.css'
 import { anchorSlot, menuContent, openMenu } from './shared/demo.js'
-import { append } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const slot = anchorSlot()

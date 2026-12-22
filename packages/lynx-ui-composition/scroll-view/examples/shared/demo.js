@@ -4,7 +4,7 @@
 // cspell:words LYNXLTRBOUNCE LYNXRTLBOUNCE
 
 import { bounceTag } from '../../../examples/shared/bounce.js'
-import { append, text, view } from '../../../shared/elements.js'
+import { append, text, view } from '../../../ui-sdk/elements.js'
 import { createScrollView } from '../../index.js'
 
 export function bouncingCards(root, rtl) {

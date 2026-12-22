@@ -9,8 +9,8 @@ import { createCheckbox } from '../../checkbox/index.js'
 import { createInput } from '../../input/index.js'
 import { createRadioGroup } from '../../radio-group/index.js'
 import { createScrollView } from '../../scroll-view/index.js'
-import { append, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createForm } from '../index.js'
 
 example(root => {

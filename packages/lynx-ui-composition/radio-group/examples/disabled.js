@@ -13,8 +13,8 @@ import {
   styled,
   text,
   view,
-} from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+} from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createRadioGroup } from '../index.js'
 
 example(root => {

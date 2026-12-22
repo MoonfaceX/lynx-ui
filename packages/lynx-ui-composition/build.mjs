@@ -11,8 +11,11 @@ import postcss from 'postcss'
 import tailwind from 'tailwindcss'
 import loadConfig from 'tailwindcss/loadConfig.js'
 
+const sdkDir = 'ui-sdk'
 const directories = await readdir('.')
-const names = directories.filter(name => existsSync(resolve(name, 'index.js')))
+const names = directories.filter(name =>
+  name !== sdkDir && existsSync(resolve(name, 'index.js'))
+)
   .sort()
 
 const runtime = '@lynx-js/lynx-runtime'
@@ -31,17 +34,23 @@ ${source}
 }
 const main = await inline('mts')
 const background = await inline('bts') + '\n'
-const mount = await readFile('shared/mount.background.js', 'utf8')
+const mount = await readFile(resolve(sdkDir, 'mount.background.js'), 'utf8')
 const keyboard = await readFile('input/keyboard.background.js', 'utf8')
 await mkdir('dist', { recursive: true })
 await writeFile('dist/mount.background.js', background + mount)
-for (const name of names) {
+// SDK entries have standalone scripts but no component example directory.
+const sdkEntries = ['layer', 'positioner']
+const factories = [
+  ...names.map(name => [name, './' + name + '/index.js']),
+  ...sdkEntries.map(name => [name, './' + sdkDir + '/' + name + '.js']),
+]
+for (const [name, entry] of factories) {
   // A standalone script exposes just this module's named factories on the main thread.
   const { metafile } = await build({
     metafile: true,
     stdin: {
       contents:
-        `import * as api from './${name}/index.js'; Object.assign(globalThis, api)`,
+        `import * as api from '${entry}'; Object.assign(globalThis, api)`,
       resolveDir: resolve('.'),
     },
     bundle: true,
@@ -62,10 +71,10 @@ ${main}
 }
 
 const pages = {}
-for (const name of [...names, 'shared']) {
+for (const name of [...names, sdkDir]) {
   const folder = name + '/examples'
   const files = await readdir(folder, { withFileTypes: true })
-  const prefix = name === 'shared' ? 'common' : name
+  const prefix = name === sdkDir ? 'common' : name
   for (const file of files) {
     if (!file.isFile() || !file.name.endsWith('.js')) continue
     const entry = basename(file.name, '.js')
@@ -73,7 +82,7 @@ for (const name of [...names, 'shared']) {
     if (pages[id]) throw new Error('Duplicate example ' + id)
     pages[id] = './' + folder + '/' + file.name
   }
-  if (name !== 'shared' && !pages[name]) {
+  if (name !== sdkDir && !pages[name]) {
     throw new Error('Missing primary example in ' + folder)
   }
 }
@@ -110,7 +119,7 @@ for (const [name, entry] of Object.entries(pages)) {
   const folder = resolve(entry, '..', '..')
   const component = basename(folder)
   const inputs = metafile.outputs['dist/' + name + '.js'].inputs
-  if (component !== 'shared' && !(component + '/index.js' in inputs)) {
+  if (component !== sdkDir && !(component + '/index.js' in inputs)) {
     throw new Error(entry + ' must use the ' + component + ' composition')
   }
   if (styles.includes('@tailwind ')) {

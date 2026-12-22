@@ -9,8 +9,8 @@ import '../../../../apps/examples/Sheet/shared/base.css'
 import '../../../../apps/examples/Sheet/Directional/index.css'
 import { closeButton, panel, trigger } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 const drawers = [
   {

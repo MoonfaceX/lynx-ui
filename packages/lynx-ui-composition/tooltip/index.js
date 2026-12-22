@@ -2,7 +2,7 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { anchor } from '../shared/anchor.js'
+import { anchor } from '../ui-sdk/anchor.js'
 
 export function createTooltip(parent, options) {
   return anchor(parent, {

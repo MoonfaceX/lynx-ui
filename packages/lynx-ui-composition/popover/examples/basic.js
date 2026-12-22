@@ -6,8 +6,8 @@ import '../../../../apps/examples/Popover/Basic/index.css'
 import '../../../../apps/examples/Popover/shared/OptionsMenu/index.css'
 import '../../../../apps/examples/Popover/shared/EllipsisIcon/index.css'
 import { createButton } from '../../button/index.js'
-import { styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createPopover } from '../index.js'
 
 function section(title, rows) {

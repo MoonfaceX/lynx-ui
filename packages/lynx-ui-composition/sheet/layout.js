@@ -10,7 +10,7 @@ import {
   listen,
   styled,
   view,
-} from '../shared/elements.js'
+} from '../ui-sdk/elements.js'
 
 // Move a separate native layer so the border stays with the button on iOS.
 // Keep the caller's styles intact and wait for the first native measurement.

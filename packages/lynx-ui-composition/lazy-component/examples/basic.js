@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/LazyComponent/Basic/index.css'
 import { createButton } from '../../button/index.js'
-import { append, attributes, flush, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, attributes, flush, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createLazyComponent } from '../index.js'
 
 function render() {

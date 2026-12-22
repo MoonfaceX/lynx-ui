@@ -5,8 +5,8 @@
 import '../../../../apps/examples/Switch/Themed/index.css'
 import { cardClass, styledSwitch } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const card = view(

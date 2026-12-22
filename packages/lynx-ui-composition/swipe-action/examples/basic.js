@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/SwipeAction/Basic/index.css'
 import { createButton } from '../../button/index.js'
-import { append, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createSwipeAction } from '../index.js'
 
 example(root => {

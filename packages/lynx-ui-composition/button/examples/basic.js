@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/Button/Basic/index.css'
 import '../../../../apps/examples/Button/shared/Heart/index.css'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createButton } from '../index.js'
 
 example(root => {

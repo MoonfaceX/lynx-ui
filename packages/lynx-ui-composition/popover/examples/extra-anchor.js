@@ -7,8 +7,8 @@ import '../../../../apps/examples/Popover/shared/EllipsisIcon/index.css'
 import '../../../../apps/examples/Popover/shared/base.css'
 import '../../../../apps/examples/Popover/ExtraAnchor/index.css'
 import { anchorSlot, ellipsis, menuContent } from './shared/demo.js'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createPopover } from '../index.js'
 
 example(root => {
