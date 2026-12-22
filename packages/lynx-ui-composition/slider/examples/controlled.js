@@ -14,8 +14,8 @@ import {
   sliderRow,
 } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 
 example(root => {
   const label = text('slider-label', '32%')

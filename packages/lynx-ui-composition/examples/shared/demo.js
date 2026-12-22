@@ -3,7 +3,7 @@
 // LICENSE file in the root directory of this source tree.
 
 import { createButton } from '../../button/index.js'
-import { append, attributes, pageId, text } from '../../shared/elements.js'
+import { append, attributes, pageId, text } from '../../ui-sdk/elements.js'
 
 // Helpers for example pages. Ownership stays with the page that creates a node.
 export function action(className, labelClass, label, onClick) {

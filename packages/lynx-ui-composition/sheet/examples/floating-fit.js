@@ -16,8 +16,8 @@ import {
 } from './shared/surface.js'
 import { createButton } from '../../button/index.js'
 import { replaceChildren } from '../../examples/shared/demo.js'
-import { flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   launch(

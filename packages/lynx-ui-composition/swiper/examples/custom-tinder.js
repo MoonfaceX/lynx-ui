@@ -3,9 +3,9 @@
 // LICENSE file in the root directory of this source tree.
 
 import '../../../../apps/examples/Swiper/CustomTinder/styles.css'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
-import { clamp } from '../../shared/pan.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
+import { clamp } from '../../ui-sdk/pan.js'
 import { createSwiper } from '../index.js'
 
 example(root => {

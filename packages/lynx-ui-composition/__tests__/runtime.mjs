@@ -60,6 +60,13 @@ export function runtime(...names) {
       handler({ detail: data, target: { uid: element.id } })
     }
   }
+  function querySelector(root, selector) {
+    for (const child of root.children) {
+      if (child.domId && '#' + child.domId === selector) return child
+      const match = querySelector(child, selector)
+      if (match) return match
+    }
+  }
   const api = createContext({
     setInterval: later,
     clearInterval: clear,
@@ -93,14 +100,19 @@ export function runtime(...names) {
     __GetElementUniqueID: el => el.id,
     __GetElementByUniqueID: id => nodes[id],
     __GetID: el => el.domId,
-    __QuerySelector: (_, selector) =>
-      nodes.find(el => '#' + el.domId === selector),
+    __QuerySelector: querySelector,
     __GetParent: el => el.parent,
     __GetTag: el => el.tag,
     __GetChildren: el => el.children,
     __AppendElement(parent, child) {
       assert.ok(!child.parent, 'Cannot mount the same node twice')
       parent.children.push(child)
+      child.parent = parent
+    },
+    __InsertElementBefore(parent, child, marker) {
+      assert.ok(!child.parent, 'Cannot mount the same node twice')
+      assert.equal(marker.parent, parent)
+      parent.children.splice(parent.children.indexOf(marker), 0, child)
       child.parent = parent
     },
     __RemoveElement(parent, child) {
@@ -227,7 +239,7 @@ export function runtime(...names) {
     assert.equal(scripts.length, 1)
     assert.doesNotMatch(
       scripts[0][1],
-      /\b(?:jsxs?|useState|useEffect|useMemo|useRef|useControl|useLatest)\s*\(|shared\/fixtures\//,
+      /\b(?:jsxs?|useState|useEffect|useMemo|useRef|useControl|useLatest)\s*\(|ui-sdk\/fixtures\//,
       file,
     )
     runInContext(scripts[0][1], api)

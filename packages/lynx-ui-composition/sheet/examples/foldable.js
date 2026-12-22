@@ -7,8 +7,8 @@ import '../../../../apps/examples/Sheet/shared/surfaces.css'
 import '../../../../apps/examples/Sheet/shared/foldable.css'
 import { article } from './shared/article.js'
 import { surfaceAction } from './shared/surface.js'
-import { text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   return article(

@@ -10,9 +10,9 @@ import {
   styled,
   variants,
   view,
-} from '../shared/elements.js'
-import { afterPaint, motion } from '../shared/motion.js'
-import { pan } from '../shared/pan.js'
+} from '../ui-sdk/elements.js'
+import { afterPaint, motion } from '../ui-sdk/motion.js'
+import { pan } from '../ui-sdk/pan.js'
 
 export function createToast(parent, options) {
   const {

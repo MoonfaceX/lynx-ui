@@ -4,7 +4,7 @@
 
 import { action } from '../../../examples/shared/demo.js'
 import { createScrollView } from '../../../scroll-view/index.js'
-import { append, styled, view } from '../../../shared/elements.js'
+import { append, styled, view } from '../../../ui-sdk/elements.js'
 import { createSheet } from '../../index.js'
 
 export function trigger(label, open) {

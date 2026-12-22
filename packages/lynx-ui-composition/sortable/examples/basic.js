@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/Sortable/Basic/index.css'
 import { createDemoData } from '../../../../apps/examples/Sortable/shared/data.ts'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createSortable } from '../index.js'
 
 example(root => {

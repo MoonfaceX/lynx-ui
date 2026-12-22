@@ -9,7 +9,7 @@ import {
   text,
   variants,
   view,
-} from '../../../shared/elements.js'
+} from '../../../ui-sdk/elements.js'
 import { createInputOTP } from '../../index.js'
 
 // Keep the native editor mounted while the visible slots change.

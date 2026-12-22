@@ -3,7 +3,7 @@
 // LICENSE file in the root directory of this source tree.
 
 import { createPresence } from '../presence/index.js'
-import { append, listen, styled, variants, view } from '../shared/elements.js'
+import { append, listen, styled, variants, view } from '../ui-sdk/elements.js'
 
 export function createOverlay(parent, options) {
   const {
@@ -19,18 +19,22 @@ export function createOverlay(parent, options) {
   function setBackdropOpacity(value) {
     styled(backdrop, backdropStyle + ';opacity:' + value)
   }
-  const element = view(className, backdrop)
+  const element = styled(
+    view(className, backdrop),
+    'position:fixed;top:0;left:0;width:100%;height:100%;'
+      + (options.viewportStyle ?? ''),
+  )
   append(element, content)
   const controller = createPresence(parent, {
     ...options,
     element,
+    level,
     render(phase) {
       const open = phase === 'entering' || phase === 'entered'
-      styled(
+      __AddInlineStyle(
         element,
-        'position:fixed;top:0;left:0;width:100%;height:100%;z-index:' + level
-          + ';' + (options.viewportStyle ?? '') + ';visibility:'
-          + (phase === 'left' ? 'hidden' : 'visible'),
+        'visibility',
+        phase === 'left' ? 'hidden' : 'visible',
       )
       variants(backdrop, backdropClass, { open, closed: !open })
       render?.(phase, open, setBackdropOpacity)

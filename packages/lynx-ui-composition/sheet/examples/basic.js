@@ -6,8 +6,8 @@ import '../../../../apps/examples/Sheet/Basic/index.css'
 import '../../../../apps/examples/Sheet/shared/TriggerButton/index.css'
 import '../../../../apps/examples/Sheet/shared/ActionButton/index.css'
 import { createButton } from '../../button/index.js'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createSheet } from '../index.js'
 
 example(root => {

@@ -12,8 +12,8 @@ import {
   pageId,
   styled,
   variants,
-} from '../shared/elements.js'
-import { attachRefresh } from '../shared/refresh.js'
+} from '../ui-sdk/elements.js'
+import { attachRefresh } from '../ui-sdk/refresh.js'
 
 export function createScrollCoordinator(
   {

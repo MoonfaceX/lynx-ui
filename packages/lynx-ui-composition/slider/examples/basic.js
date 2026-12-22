@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/Slider/Basic/index.css'
 import { formatPercentage } from '../../../../apps/examples/Slider/shared/formatPercentage.ts'
-import { append, setText, styled, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, setText, styled, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createSlider } from '../index.js'
 
 example(root => {

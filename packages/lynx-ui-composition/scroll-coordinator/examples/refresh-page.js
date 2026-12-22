@@ -6,8 +6,8 @@ import '../../../../apps/examples/ScrollCoordinator/shared/base.css'
 import { collectionPager, refreshLabel, storyList } from './shared/demo.js'
 import { sections } from '../../../../apps/examples/ScrollCoordinator/shared/data.ts'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const pages = sections.map((section, index) => {

@@ -2,13 +2,16 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { append, flush } from '../shared/elements.js'
+import { flush } from '../ui-sdk/elements.js'
+import { createLayer } from '../ui-sdk/index.js'
 
 // Keep requested visibility separate from attachment during preparation and exit.
 export function createPresence(
   parent,
   {
     element,
+    level,
+    portal,
     prepare,
     render,
     duration = 0,
@@ -17,18 +20,12 @@ export function createPresence(
     onClose,
   },
 ) {
+  const layer = createLayer(parent, { element, level, portal })
   let phase = 'left'
-  let mounted = false
   let requested = false
   let revision = 0
   let timer
   let destroyed = false
-  function attach(next) {
-    if (mounted === next) return
-    mounted = next
-    if (next) append(parent, element)
-    else __RemoveElement(parent, element)
-  }
   function paint(next) {
     phase = next
     render?.(phase)
@@ -37,8 +34,9 @@ export function createPresence(
     if (destroyed) return
     forceMount = keep
     if (show === requested) {
-      if (phase === 'left' && mounted !== keep) {
-        attach(keep)
+      if (phase === 'left' && layer.isMounted() !== keep) {
+        if (keep) layer.mount()
+        else layer.unmount()
         paint('left')
         flush()
       }
@@ -56,7 +54,7 @@ export function createPresence(
         if (token !== revision) return
         paint(show ? 'entered' : 'left')
         if (token !== revision) return
-        if (!show && !forceMount) attach(false)
+        if (!show && !forceMount) layer.unmount()
         flush()
         if (show) onOpen?.()
         else onClose?.()
@@ -65,7 +63,7 @@ export function createPresence(
       else finish()
     }
     if (show) {
-      attach(true)
+      layer.mount()
       paint('measuring')
       if (token !== revision) return
       flush()
@@ -79,7 +77,7 @@ export function createPresence(
     requested = false
     revision++
     if (timer !== undefined) clearTimeout(timer)
-    attach(false)
+    layer.destroy()
     phase = 'left'
     flush()
   }
@@ -87,7 +85,7 @@ export function createPresence(
   return {
     element,
     update,
-    isMounted: () => mounted,
+    isMounted: layer.isMounted,
     isOpen: () => requested,
     getPhase: () => phase,
     show: () => update(true),

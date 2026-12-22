@@ -12,7 +12,7 @@ import {
   text,
   variants,
   view,
-} from '../shared/elements.js'
+} from '../ui-sdk/elements.js'
 
 export function createInputOTP(
   {

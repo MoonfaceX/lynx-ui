@@ -6,8 +6,8 @@ import '../../../../apps/examples/Popover/shared/OptionsMenu/index.css'
 import '../../../../apps/examples/Popover/shared/EllipsisIcon/index.css'
 import '../../../../apps/examples/Popover/BasicTailwind/index.css'
 import { anchorSlot, openMenu, optionsMenu } from './shared/demo.js'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   __SetClasses(

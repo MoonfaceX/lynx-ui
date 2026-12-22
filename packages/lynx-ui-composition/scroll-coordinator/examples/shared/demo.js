@@ -16,7 +16,7 @@ import {
   setText,
   text,
   view,
-} from '../../../shared/elements.js'
+} from '../../../ui-sdk/elements.js'
 import { createViewPager } from '../../../view-pager/index.js'
 import { createScrollCoordinator } from '../../index.js'
 

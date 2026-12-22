@@ -3,8 +3,8 @@
 // LICENSE file in the root directory of this source tree.
 
 import '../../../../apps/examples/InputOTP/Basic/index.css'
-import { append, setText, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, setText, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createInputOTP } from '../index.js'
 
 example(root => {

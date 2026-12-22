@@ -7,8 +7,8 @@ import '../../../../apps/examples/TabGroup/IndicatorMotion/index.css'
 import { tabStrip } from './shared/demo.js'
 import { tabs } from '../../../../apps/examples/TabGroup/IndicatorMotion/data.ts'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const spring = tabStrip(tabs, {

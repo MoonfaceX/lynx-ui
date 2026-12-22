@@ -4,7 +4,7 @@
 
 import '../../../../apps/examples/Dialog/Basic/index.css'
 import { createButton } from '../../button/index.js'
-import { append, text, view } from '../../shared/elements.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
 
 export function dialogParts(root) {
   const trigger = createButton({

@@ -9,8 +9,8 @@ import '../../../../apps/examples/Sortable/ShortScrollView/index.css'
 import { info, scrollButtons, sortableRows } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
 import { createScrollView } from '../../scroll-view/index.js'
-import { append } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const scroll = createScrollView({

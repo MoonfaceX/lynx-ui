@@ -3,7 +3,7 @@
 // LICENSE file in the root directory of this source tree.
 
 import { createButton } from '../../../button/index.js'
-import { setText, text, view } from '../../../shared/elements.js'
+import { setText, text, view } from '../../../ui-sdk/elements.js'
 import { createSlider } from '../../index.js'
 
 export const percent = value => Math.round(value * 100) + '%'

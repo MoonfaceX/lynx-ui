@@ -11,8 +11,8 @@ import {
   styled,
   text,
   view,
-} from '../../../shared/elements.js'
-import { clamp } from '../../../shared/pan.js'
+} from '../../../ui-sdk/elements.js'
+import { clamp } from '../../../ui-sdk/pan.js'
 import { createSwiper } from '../../index.js'
 
 export function viewportWidth(padding = 32) {

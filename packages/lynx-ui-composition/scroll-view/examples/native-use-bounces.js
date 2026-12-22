@@ -3,8 +3,8 @@
 // LICENSE file in the root directory of this source tree.
 
 import '../../../../apps/examples/ScrollView/NativeUseBounces/index.css'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createScrollView } from '../index.js'
 
 example(root => {

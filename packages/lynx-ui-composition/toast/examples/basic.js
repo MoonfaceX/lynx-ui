@@ -4,8 +4,8 @@
 
 import '../../../../apps/examples/Toast/Basic/index.css'
 import { createButton } from '../../button/index.js'
-import { append, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createToast } from '../index.js'
 
 example(root => {

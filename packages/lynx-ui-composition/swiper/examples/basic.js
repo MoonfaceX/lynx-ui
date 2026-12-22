@@ -7,8 +7,8 @@ import '../../../../apps/examples/Swiper/Common/Button/styles.css'
 import '../../../../apps/examples/Swiper/Common/Indicator/styles.css'
 import '../../../../apps/examples/Swiper/Common/Card/styles.css'
 import { createButton } from '../../button/index.js'
-import { append, setText, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, setText, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createSwiper } from '../index.js'
 
 example(root => {

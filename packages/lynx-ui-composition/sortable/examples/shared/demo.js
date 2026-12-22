@@ -4,7 +4,7 @@
 
 import { createDemoData } from '../../../../../apps/examples/Sortable/shared/data.ts'
 import { action } from '../../../examples/shared/demo.js'
-import { append, text, view } from '../../../shared/elements.js'
+import { append, text, view } from '../../../ui-sdk/elements.js'
 import { createSortable } from '../../index.js'
 
 export function scrollButtons(scroll) {

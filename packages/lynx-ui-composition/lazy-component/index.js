@@ -10,8 +10,8 @@ import {
   measure,
   styled,
   view,
-} from '../shared/elements.js'
-import { mountClient } from '../shared/mount.js'
+} from '../ui-sdk/elements.js'
+import { mountClient } from '../ui-sdk/mount.js'
 
 function rect({ left, top, width, height }) {
   return { left, top, width, height }

@@ -9,8 +9,8 @@ import '../../../../apps/examples/Sheet/shared/base.css'
 import '../../../../apps/examples/Sheet/Controlled/index.css'
 import { closeButton, panel, snap } from './shared/demo.js'
 import { createButton } from '../../button/index.js'
-import { append, flush, setText, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, setText, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const status = text('subtitle-text', 'show: false')

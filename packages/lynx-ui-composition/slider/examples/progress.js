@@ -6,8 +6,8 @@ import '../../../../apps/examples/Slider/shared/base.css'
 import '../../../../apps/examples/Slider/Progress/index.css'
 import { percent, section } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, setText, text, view } from '../../shared/elements.js'
-import { canvas, example } from '../../shared/example.js'
+import { append, setText, text, view } from '../../ui-sdk/elements.js'
+import { canvas, example } from '../../ui-sdk/example.js'
 import { createSlider } from '../index.js'
 
 example(root => {

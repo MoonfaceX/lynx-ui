@@ -3,8 +3,8 @@
 // LICENSE file in the root directory of this source tree.
 
 import { dialogParts } from '../../examples/shared/dialog-example.js'
-import { listen, variants } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { listen, variants } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createOverlay } from '../index.js'
 
 example(root => {

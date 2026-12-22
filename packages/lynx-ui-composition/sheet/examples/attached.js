@@ -10,8 +10,8 @@ import '../../../../apps/examples/Sheet/shared/surfaces.css'
 import '../../../../apps/examples/Sheet/Attached/index.css'
 import { panel } from './shared/demo.js'
 import { launch, surfaceAction } from './shared/surface.js'
-import { text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   launch(

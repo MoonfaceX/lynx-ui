@@ -16,7 +16,7 @@ import {
   styled,
   text,
   view,
-} from '../../../shared/elements.js'
+} from '../../../ui-sdk/elements.js'
 
 export function article(root, launcher) {
   __SetClasses(root, 'demo-container article-stage lunaris-dark')

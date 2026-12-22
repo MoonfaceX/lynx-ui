@@ -14,8 +14,8 @@ import {
   detail,
   text,
   view,
-} from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+} from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createViewPager } from '../index.js'
 
 example(root => {

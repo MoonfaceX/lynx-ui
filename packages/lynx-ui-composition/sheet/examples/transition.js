@@ -15,8 +15,8 @@ import {
   surfaceAction,
   surfacePanel,
 } from './shared/surface.js'
-import { view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   launch(

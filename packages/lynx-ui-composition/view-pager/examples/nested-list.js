@@ -9,8 +9,8 @@ import { sections } from '../../../../apps/examples/ViewPager/NestedList/data.ts
 import { createButton } from '../../button/index.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
 import { createList } from '../../list/index.js'
-import { append, detail, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, detail, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createViewPager } from '../index.js'
 
 example(root => {

@@ -5,8 +5,8 @@
 import '../../../../apps/examples/ViewPager/shared/gradients.css'
 import '../../../../apps/examples/ViewPager/DynamicHeight/index.css'
 import { pages } from '../../../../apps/examples/ViewPager/DynamicHeight/data.ts'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createViewPager } from '../index.js'
 
 example(root => {

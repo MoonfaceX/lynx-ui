@@ -3,7 +3,7 @@
 // LICENSE file in the root directory of this source tree.
 
 import { dialogParts } from '../../examples/shared/dialog-example.js'
-import { example } from '../../shared/example.js'
+import { example } from '../../ui-sdk/example.js'
 import { createDialog } from '../index.js'
 
 example(root => createDialog(root, dialogParts(root)))

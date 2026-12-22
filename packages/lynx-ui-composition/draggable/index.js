@@ -2,8 +2,8 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { attributes, flush, styled, view } from '../shared/elements.js'
-import { clamp, pan } from '../shared/pan.js'
+import { attributes, flush, styled, view } from '../ui-sdk/elements.js'
+import { clamp, pan } from '../ui-sdk/pan.js'
 
 export function createDraggable(
   {

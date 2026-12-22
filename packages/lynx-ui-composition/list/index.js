@@ -10,7 +10,7 @@ import {
   listen,
   pageId,
   styled,
-} from '../shared/elements.js'
+} from '../ui-sdk/elements.js'
 
 // Native owns a visible cell until it enqueues its sign. Only then can we
 // reuse the list-item for another index, including during batched layout.

@@ -8,7 +8,7 @@ import {
   listen,
   pageId,
   styled,
-} from '../shared/elements.js'
+} from '../ui-sdk/elements.js'
 
 export function createInput(options = {}) {
   const {

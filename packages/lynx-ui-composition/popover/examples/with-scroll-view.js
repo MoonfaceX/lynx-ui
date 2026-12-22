@@ -9,12 +9,11 @@ import '../../../../apps/examples/Popover/WithScrollView/index.css'
 import { anchorSlot, menuContent, openMenu } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
 import { createScrollView } from '../../scroll-view/index.js'
-import { append, styled, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const slot = anchorSlot()
-  const menu = openMenu(slot, styled(menuContent(), 'z-index:1000'))
   const scroll = createScrollView({
     className: 'scroll-view',
     content: view('scroll-view-content', slot),
@@ -23,5 +22,7 @@ example(root => {
     },
   })
   append(root, scroll.element)
+  // Keep the theme on the menu without inheriting the scroller's clipping.
+  const menu = openMenu(slot, menuContent(), { portal: root, level: 1000 })
   return disposeTogether(scroll, menu)
 })

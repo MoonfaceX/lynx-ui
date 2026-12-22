@@ -9,8 +9,8 @@ import {
   replaceChildren,
 } from '../../examples/shared/demo.js'
 import { createScrollView } from '../../scroll-view/index.js'
-import { append, flush, text, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, flush, text, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 import { createLazyComponent } from '../index.js'
 
 example(root => {

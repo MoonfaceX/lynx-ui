@@ -8,8 +8,8 @@ import '../../../../apps/examples/Popover/shared/base.css'
 import '../../../../apps/examples/Popover/Backdrop/index.css'
 import { anchorSlot, menuContent, openMenu } from './shared/demo.js'
 import { disposeTogether } from '../../examples/shared/demo.js'
-import { append, listen, styled, view } from '../../shared/elements.js'
-import { example } from '../../shared/example.js'
+import { append, listen, styled, view } from '../../ui-sdk/elements.js'
+import { example } from '../../ui-sdk/example.js'
 
 example(root => {
   const slot = anchorSlot()

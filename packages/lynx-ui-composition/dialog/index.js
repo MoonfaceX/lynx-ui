@@ -3,8 +3,8 @@
 // LICENSE file in the root directory of this source tree.
 
 import { createOverlay } from '../overlay/index.js'
-import { attributes, listen, variants } from '../shared/elements.js'
-import { listenTrigger } from '../shared/press.js'
+import { attributes, listen, variants } from '../ui-sdk/elements.js'
+import { listenTrigger } from '../ui-sdk/press.js'
 
 export function createDialog(parent, options) {
   const { content, contentClass, trigger, close } = options

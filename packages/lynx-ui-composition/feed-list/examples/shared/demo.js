@@ -4,7 +4,7 @@
 // cspell:words FEEDLISTRTL
 
 import { bounceTag } from '../../../examples/shared/bounce.js'
-import { append, text, view } from '../../../shared/elements.js'
+import { append, text, view } from '../../../ui-sdk/elements.js'
 import { createFeedList } from '../../index.js'
 
 export function horizontalFeed(root, rtl) {

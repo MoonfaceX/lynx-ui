@@ -35,6 +35,8 @@ This repository follows a standard Monorepo structure. Understanding this is cru
   example helpers in the workspace’s `examples/shared/`. Only files directly
   under a component’s `examples/` are pages. Keep reusable behavior in
   the factory or its runtime modules and test the factory independently.
+  Register standalone scripts for shared behaviors in `build.mjs` separately
+  from the component directories used for example discovery.
   The build rejects example imports in standalone factories and pages
   that omit their own component. Reuse styles and data from `apps/examples`
   without importing React or TSX entries. Build with

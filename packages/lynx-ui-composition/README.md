@@ -23,13 +23,19 @@ Compare each primary page with its corresponding `Basic` example. [ScrollCoordin
 
 The build produces 135 pages for 27 factories. They cover the 133 entries enabled in the example registry and two independent Overlay and Presence demonstrations. The test suite compares the JavaScript entry files with the enabled entries in each example configuration.
 
-The build discovers each `.js` file directly under `examples/`. [Slider Basic](slider/examples/basic.js) produces `dist/slider.lynxml`, and [PriceRange](slider/examples/price-range.js) produces `dist/slider-price-range.lynxml`. The [shared PreCommitHook page](shared/examples/pre-commit-hook.js) keeps the public name `dist/common-pre-commit-hook.lynxml`.
+The build discovers each `.js` file directly under `examples/`. [Slider Basic](slider/examples/basic.js) produces `dist/slider.lynxml`, and [PriceRange](slider/examples/price-range.js) produces `dist/slider-price-range.lynxml`. The [ui-sdk PreCommitHook page](ui-sdk/examples/pre-commit-hook.js) keeps the public name `dist/common-pre-commit-hook.lynxml`.
 
 Place helpers used by one component’s examples in its `examples/shared/` directory, as in [Sheet](sheet/examples/shared/demo.js). Put helpers shared across components in the [workspace’s `examples/shared/` directory](examples/shared/). These files do not generate pages.
 
 The entries call composition factories directly and reuse styles, data and plain utilities from `apps/examples`. The build rejects JSX, TSX and React imports. The resulting LynXML contains the page script and styles. Keyboard avoidance and deferred mounting also use the background runtime. Check gestures, animations and list recycling against the ReactLynx examples in a native host.
 
 ## Using the standalone components
+
+[createLayer](ui-sdk/layer.js) is also available as `dist/layer.js`. Pass a detached node to `createLayer(parent, { element, portal, level })`. The layer mounts under `parent` by default. At creation, set `portal: true` to mount under the page or pass a node as `portal` to choose a host. The optional numeric `level` sets z-index and orders layers at that destination, with ties in mount order. Use `mount()`, `unmount()` and `isMounted()` to manage attachment. The caller flushes the batch. `destroy()` detaches the node and prevents remounting.
+
+[createPositioner](ui-sdk/positioner.js) is available as `dist/positioner.js`. Pass an anchor and a floating wrapper. Call `remeasure()` on scroll and use `isPositioned()` to guard interactions. See [ui-sdk](ui-sdk/README.md) for a complete example with a layer.
+
+Popover and Tooltip keep the trigger in place and use viewport coordinates for the floating panel when a portal is set. The [scroll example](popover/examples/with-scroll-view.js) mounts the panel under the themed root, outside the scroller, and calls `remeasure()` on scroll. Presence and Overlay also accept `portal`.
 
 `createScrollView` and `createFeedList` accept `bounceableOptions` as a boolean or an object. Set `enableBounces` and pass the edge nodes as `upperBounceItem` and `lowerBounceItem`. Use `startBounceTriggerDistance` and `endBounceTriggerDistance` to control `onScrollToBounces({ direction })`. Mount `element` and use `scrollElement` for the native scroll node when a wrapper is present. See [native bounce events](scroll-view/examples/native-use-bounces.js) and [horizontal lists](feed-list/examples/shared/demo.js).
 

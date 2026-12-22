@@ -2,7 +2,7 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { attachBounce, bounceOptions } from '../shared/bounce.js'
+import { attachBounce, bounceOptions } from '../ui-sdk/bounce.js'
 import {
   append,
   attributes,
@@ -11,7 +11,7 @@ import {
   listen,
   pageId,
   styled,
-} from '../shared/elements.js'
+} from '../ui-sdk/elements.js'
 
 function supportsNewScroller() {
   const version = LynxRuntime.getSystemInfo()?.lynxSdkVersion

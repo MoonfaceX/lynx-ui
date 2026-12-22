@@ -8,8 +8,8 @@ import '../../../../apps/examples/Sortable/WithScrollView/index.css'
 import { createDemoData } from '../../../../apps/examples/Sortable/shared/data.ts'
 import { disposeTogether } from '../../examples/shared/demo.js'
 import { createScrollView } from '../../scroll-view/index.js'
-import { append, styled, text, view } from '../../shared/elements.js'
-import { bindPage } from '../../shared/example.js'
+import { append, styled, text, view } from '../../ui-sdk/elements.js'
+import { bindPage } from '../../ui-sdk/example.js'
 import { createSortable } from '../index.js'
 
 bindPage(() => {

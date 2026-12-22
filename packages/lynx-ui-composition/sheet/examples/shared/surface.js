@@ -8,9 +8,9 @@ import {
   disposeTogether,
   screenSize,
 } from '../../../examples/shared/demo.js'
-import { append, detail, listen, text, view } from '../../../shared/elements.js'
-import { motion, spring } from '../../../shared/motion.js'
-import { clamp } from '../../../shared/pan.js'
+import { append, detail, listen, text, view } from '../../../ui-sdk/elements.js'
+import { motion, spring } from '../../../ui-sdk/motion.js'
+import { clamp } from '../../../ui-sdk/pan.js'
 import { createSheetBody } from '../../index.js'
 
 export function surfaceAction(label, fn) {

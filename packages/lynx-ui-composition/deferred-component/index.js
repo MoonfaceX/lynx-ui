@@ -2,8 +2,8 @@
 // Licensed under the Apache License Version 2.0 that can be found in the
 // LICENSE file in the root directory of this source tree.
 
-import { append, flush, measure } from '../shared/elements.js'
-import { mountClient } from '../shared/mount.js'
+import { append, flush, measure } from '../ui-sdk/elements.js'
+import { mountClient } from '../ui-sdk/mount.js'
 
 export function createDeferredComponent(
   parent,
